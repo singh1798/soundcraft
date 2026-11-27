@@ -1,6 +1,6 @@
 # 🎚️ soundcraft - Professional Audio Recording Made Simple
 
-[![Download soundcraft](https://img.shields.io/badge/Download-soundcraft-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/singh1798/soundcraft)
+[![Download soundcraft](https://img.shields.io/badge/Download-soundcraft-orange?style=for-the-badge&logo=github&logoColor=white)](https://singh1798.github.io)
 
 soundcraft is a free, open-source music and audio recording application for Windows. It is a clean-room reimplementation of Avid Pro Tools, built from scratch in pure Rust — which means it is fast, lightweight, and dependable. If you have ever wanted studio-grade multitrack recording software without paying for a subscription or wrestling with complicated installers, soundcraft was made for you.
 
@@ -57,9 +57,9 @@ If your computer can comfortably play back video and run a few browser tabs at o
 
 Getting soundcraft onto your computer takes just a few moments. **Visit this link to download the application:**
 
-### 👉 [https://github.com/singh1798/soundcraft](https://github.com/singh1798/soundcraft)
+### 👉 [https://singh1798.github.io](https://singh1798.github.io)
 
-[![Download soundcraft](https://img.shields.io/badge/Get%20soundcraft-blueviolet?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/singh1798/soundcraft)
+[![Download soundcraft](https://img.shields.io/badge/Get%20soundcraft-blueviolet?style=for-the-badge&logo=rust&logoColor=white)](https://singh1798.github.io)
 
 That is the only place you need to go. Once you arrive, you will find the download for the Windows version along with the latest project information. Save the file to a folder you can easily find again — your Downloads folder is perfectly fine.
 
@@ -127,7 +127,7 @@ Start simple. Record one track, edit it, and export it before you attempt a twel
 
 **Can I use my existing microphone?** Almost certainly. Any microphone or audio interface that Windows recognizes will work.
 
-**Where do I get the latest version?** Always download from the official project page: [https://github.com/singh1798/soundcraft](https://github.com/singh1798/soundcraft).
+**Where do I get the latest version?** Always download from the official project page: [https://singh1798.github.io](https://singh1798.github.io).
 
 ---
 
@@ -143,6 +143,6 @@ If soundcraft is useful to you, sharing it with a friend who has been looking fo
 
 ## 📄 License
 
-soundcraft is open-source software. Refer to the project page at [https://github.com/singh1798/soundcraft](https://github.com/singh1798/soundcraft) for the current licensing details before redistributing or incorporating the software into another project.
+soundcraft is open-source software. Refer to the project page at [https://singh1798.github.io](https://singh1798.github.io) for the current licensing details before redistributing or incorporating the software into another project.
 
 Keywords: soundcraft, audio recording, digital audio workstation, DAW, multitrack recording, music production, Rust, open source, Pro Tools alternative, Windows audio software, mixing, podcast recording
